@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лабораторна робота №8 — Адаптивне Portfolio</title>
+  <link rel="stylesheet" href="lab8.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#" class="brand">Portfolio.</a>
+
+      <nav class="nav">
+        <a href="#about">Про мене</a>
+        <a href="#projects">Проєкти</a>
+        <a href="#contacts">Контакти</a>
+      </nav>
+
+      <a href="#contacts" class="btn-primary desktop-cta">Зв'язатися</a>
+
+      <details class="mobile-menu">
+        <summary class="mobile-menu-btn">Меню</summary>
+        <div class="mobile-menu-panel">
+          <a href="#about">Про мене</a>
+          <a href="#projects">Проєкти</a>
+          <a href="#contacts">Контакти</a>
+          <a href="#contacts" class="btn-primary">Зв'язатися</a>
+        </div>
+      </details>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="about">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="badge">Web &amp; Mobile UI</span>
+          <h1>Привіт, я розробник веб-інтерфейсів і додатків</h1>
+          <p>Створюю акуратні, адаптивні та зрозумілі веб-сторінки для десктопів і мобільних пристроїв з фокусом на структуру, типографіку та зручність.</p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn-primary">Переглянути роботи</a>
+            <a href="#contacts" class="btn-secondary">Контакти</a>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div class="avatar-box">UI / MOBILE</div>
+          <div class="hero-stats">
+            <div>
+              <strong>8+</strong>
+              <span>Практичних і лабораторних робіт</span>
+            </div>
+            <div>
+              <strong>Responsive</strong>
+              <span>Desktop, Tablet, Mobile</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects" id="projects">
+      <div class="container">
+        <h2>Вибрані проєкти</h2>
+        <div class="projects-grid">
+          <article class="project-card">
+            <h3>YouTube Flexbox Layout</h3>
+            <p>Адаптивна структура головної сторінки з навігацією, категоріями та картками відео.</p>
+          </article>
+          <article class="project-card">
+            <h3>Fullsize Keyboard Grid</h3>
+            <p>Повнорозмірна клавіатура на CSS Grid із тінями, кастомними шрифтами та станами клавіш.</p>
+          </article>
+          <article class="project-card">
+            <h3>Responsive Portfolio UI</h3>
+            <p>Головна сторінка портфоліо з коректним відображенням на смартфонах і планшетах.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contacts">
+    <div class="container footer-inner">
+      <p>© 2026 Portfolio. Усі права захищено.</p>
+      <a href="mailto:example@email.com">example@email.com</a>
+    </div>
+  </footer>
+</body>
+</html>
