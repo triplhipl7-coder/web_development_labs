@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Практична робота №4 — Fullsize клавіатура</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="prakt4.css">
+</head>
+<body>
+  <div class="keyboard-frame">
+    <div class="top-bar">
+      <div class="fn-group">
+        <button class="key">Esc</button>
+      </div>
+      <div class="fn-group">
+        <button class="key">F1</button>
+        <button class="key">F2</button>
+        <button class="key">F3</button>
+        <button class="key">F4</button>
+      </div>
+      <div class="fn-group">
+        <button class="key">F5</button>
+        <button class="key">F6</button>
+        <button class="key">F7</button>
+        <button class="key">F8</button>
+      </div>
+      <div class="fn-group">
+        <button class="key">F9</button>
+        <button class="key">F10</button>
+        <button class="key">F11</button>
+        <button class="key">F12</button>
+      </div>
+      <div class="fn-group">
+        <button class="key">PrtSc</button>
+        <button class="key">ScrLk</button>
+        <button class="key">Pause</button>
+      </div>
+      <div class="leds">
+        <span class="led active" title="Num Lock"></span>
+        <span class="led" title="Caps Lock"></span>
+        <span class="led" title="Scroll Lock"></span>
+      </div>
+    </div>
+
+    <div class="main-grid">
+      <!-- Основний блок клавіш (15 колонок) -->
+      <div class="alpha-grid">
+        <!-- Рядок 1 -->
+        <button class="key">~ `</button>
+        <button class="key">! 1</button>
+        <button class="key">@ 2</button>
+        <button class="key"># 3</button>
+        <button class="key">$ 4</button>
+        <button class="key">% 5</button>
+        <button class="key">^ 6</button>
+        <button class="key">&amp; 7</button>
+        <button class="key">* 8</button>
+        <button class="key">( 9</button>
+        <button class="key">) 0</button>
+        <button class="key">_ -</button>
+        <button class="key">+ =</button>
+        <button class="key wide-2">Backspace</button>
+
+        <!-- Рядок 2 -->
+        <button class="key wide-15">Tab</button>
+        <button class="key">Q</button>
+        <button class="key">W</button>
+        <button class="key">E</button>
+        <button class="key">R</button>
+        <button class="key">T</button>
+        <button class="key">Y</button>
+        <button class="key">U</button>
+        <button class="key">I</button>
+        <button class="key">O</button>
+        <button class="key">P</button>
+        <button class="key">{ [</button>
+        <button class="key">} ]</button>
+        <button class="key wide-15">| \</button>
+
+        <!-- Рядок 3 -->
+        <button class="key wide-175">Caps Lock</button>
+        <button class="key">A</button>
+        <button class="key">S</button>
+        <button class="key">D</button>
+        <button class="key">F</button>
+        <button class="key">G</button>
+        <button class="key">H</button>
+        <button class="key">J</button>
+        <button class="key">K</button>
+        <button class="key">L</button>
+        <button class="key">: ;</button>
+        <button class="key">" '</button>
+        <button class="key enter-key">Enter</button>
+
+        <!-- Рядок 4 -->
+        <button class="key wide-225">Shift</button>
+        <button class="key">Z</button>
+        <button class="key">X</button>
+        <button class="key">C</button>
+        <button class="key">V</button>
+        <button class="key">B</button>
+        <button class="key">N</button>
+        <button class="key">M</button>
+        <button class="key">&lt; ,</button>
+        <button class="key">&gt; .</button>
+        <button class="key">? /</button>
+        <button class="key wide-275">Shift</button>
+
+        <!-- Рядок 5 -->
+        <button class="key mod-key">Ctrl</button>
+        <button class="key mod-key">Win</button>
+        <button class="key mod-key">Alt</button>
+        <button class="key spacebar">Space</button>
+        <button class="key mod-key">AltGr</button>
+        <button class="key mod-key">Fn</button>
+        <button class="key mod-key">Menu</button>
+        <button class="key mod-key">Ctrl</button>
+      </div>
+
+      <!-- Навігаційний блок та стрілки -->
+      <div class="nav-grid">
+        <button class="key">Ins</button>
+        <button class="key">Home</button>
+        <button class="key">PgUp</button>
+        <button class="key">Del</button>
+        <button class="key">End</button>
+        <button class="key">PgDn</button>
+
+        <div class="arrows-grid">
+          <span class="empty"></span>
+          <button class="key">↑</button>
+          <span class="empty"></span>
+          <button class="key">←</button>
+          <button class="key">↓</button>
+          <button class="key">→</button>
+        </div>
+      </div>
+
+      <!-- Цифровий блок (Numpad) -->
+      <div class="numpad-grid">
+        <button class="key">Num</button>
+        <button class="key">/</button>
+        <button class="key">*</button>
+        <button class="key">-</button>
+
+        <button class="key">7</button>
+        <button class="key">8</button>
+        <button class="key">9</button>
+        <button class="key num-tall">+</button>
+
+        <button class="key">4</button>
+        <button class="key">5</button>
+        <button class="key">6</button>
+
+        <button class="key">1</button>
+        <button class="key">2</button>
+        <button class="key">3</button>
+        <button class="key num-tall">Enter</button>
+
+        <button class="key num-wide">0</button>
+        <button class="key">.</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
