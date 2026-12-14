@@ -1,0 +1,144 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #0b1d2a, #163a4a);
+  color: #18222f;
+}
+
+.postcard {
+  position: relative;
+  width: 100%;
+  max-width: 620px;
+  padding: 36px 32px;
+  border-radius: 20px;
+  background-color: #ffffff;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.32);
+}
+
+.postcard--festive {
+  border: 2px solid #d4a84f;
+}
+
+.postcard__decor {
+  text-align: center;
+  letter-spacing: 8px;
+  color: #d4a84f;
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.postcard__header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.postcard__tag {
+  display: inline-block;
+  padding: 5px 14px;
+  border-radius: 999px;
+  background-color: rgba(200, 62, 55, 0.12);
+  color: #c83e37;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.postcard__title {
+  font-size: 28px;
+  line-height: 1.25;
+  margin-bottom: 10px;
+}
+
+.postcard__subtitle {
+  color: #526071;
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+.postcard__footer {
+  margin-top: 24px;
+  padding-top: 18px;
+  border-top: 1px solid #e6ecf2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.postcard__sign {
+  font-size: 14px;
+  color: #526071;
+}
+
+.postcard__btn {
+  border: none;
+  border-radius: 12px;
+  padding: 10px 20px;
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.postcard__btn--accent {
+  background-color: #c83e37;
+  color: #ffffff;
+}
+
+.postcard__btn--accent:hover {
+  background-color: #a82e28;
+}
+
+.wishes {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.wishes__item {
+  padding: 16px;
+  border-radius: 14px;
+  background-color: #f6f8fb;
+  border: 1px solid #e3e8f0;
+}
+
+.wishes__item--highlight {
+  background-color: rgba(212, 168, 79, 0.12);
+  border-color: rgba(212, 168, 79, 0.45);
+}
+
+.wishes__heading {
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+.wishes__text {
+  font-size: 14px;
+  line-height: 1.45;
+  color: #526071;
+}
+
+@media (max-width: 560px) {
+  .postcard {
+    padding: 26px 20px;
+  }
+
+  .postcard__title {
+    font-size: 23px;
+  }
+
+  .wishes {
+    grid-template-columns: 1fr;
+  }
+}
