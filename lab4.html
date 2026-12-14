@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лабораторна робота №4 — Weekly Plan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="lab4.css">
+</head>
+<body>
+  <div class="planner-wrapper">
+    <div class="planner-sheet">
+      <!-- Верхня шапка планера -->
+      <header class="planner-header">
+        <h1 class="planner-title">WEEKLY PLAN</h1>
+
+        <div class="meta-fields">
+          <div class="meta-line">
+            <label for="week-of">WEEK OF</label>
+            <input type="text" id="week-of" class="line-input" aria-label="Week of">
+          </div>
+          <div class="meta-line">
+            <label for="healthy-habit">HEALTHY HABIT</label>
+            <input type="text" id="healthy-habit" class="line-input" aria-label="Healthy habit">
+          </div>
+        </div>
+
+        <div class="status-checks">
+          <label class="check-row">
+            <span>ROCKED IT</span>
+            <input type="checkbox" aria-label="Rocked it">
+          </label>
+          <label class="check-row">
+            <span>ROOM FOR IMPROVEMENT</span>
+            <input type="checkbox" aria-label="Room for improvement">
+          </label>
+        </div>
+      </header>
+
+      <!-- Основна Grid-сітка планера -->
+      <main class="planner-grid">
+        <!-- Ліва колонка TO DO -->
+        <aside class="todo-column">
+          <div class="todo-heading">TO DO</div>
+
+          <section class="todo-group">
+            <h2 class="section-label">TOP 3 GOALS</h2>
+            <ul class="task-list">
+              <li class="task-item">
+                <input type="checkbox" aria-label="Goal 1">
+                <input type="text" class="task-line" aria-label="Goal 1 text">
+              </li>
+              <li class="task-item">
+                <input type="checkbox" aria-label="Goal 2">
+                <input type="text" class="task-line" aria-label="Goal 2 text">
+              </li>
+              <li class="task-item">
+                <input type="checkbox" aria-label="Goal 3">
+                <input type="text" class="task-line" aria-label="Goal 3 text">
+              </li>
+            </ul>
+          </section>
+
+          <section class="todo-group">
+            <h2 class="section-label">EVERYTHING ELSE</h2>
+            <ul class="task-list">
+              <li class="task-item"><input type="checkbox"><input type="text" class="task-line"></li>
+              <li class="task-item"><input type="checkbox"><input type="text" class="task-line"></li>
+              <li class="task-item"><input type="checkbox"><input type="text" class="task-line"></li>
+              <li class="task-item"><input type="checkbox"><input type="text" class="task-line"></li>
+              <li class="task-item"><input type="checkbox"><input type="text" class="task-line"></li>
+              <li class="task-item"><input type="checkbox"><input type="text" class="task-line"></li>
+              <li class="task-item"><input type="checkbox"><input type="text" class="task-line"></li>
+              <li class="task-item"><input type="checkbox"><input type="text" class="task-line"></li>
+              <li class="task-item"><input type="checkbox"><input type="text" class="task-line"></li>
+              <li class="task-item"><input type="checkbox"><input type="text" class="task-line"></li>
+            </ul>
+          </section>
+
+          <section class="todo-group">
+            <h2 class="section-label">NEXT WEEK</h2>
+            <ul class="task-list">
+              <li class="task-item"><input type="checkbox"><input type="text" class="task-line"></li>
+              <li class="task-item"><input type="checkbox"><input type="text" class="task-line"></li>
+              <li class="task-item"><input type="checkbox"><input type="text" class="task-line"></li>
+              <li class="task-item"><input type="checkbox"><input type="text" class="task-line"></li>
+            </ul>
+          </section>
+        </aside>
+
+        <!-- Права частина: дні тижня -->
+        <section class="days-grid">
+          <article class="day-card day-monday">
+            <div class="day-header">
+              <span>MONDAY</span>
+              <input type="checkbox" aria-label="Monday done">
+            </div>
+            <textarea class="day-notes" aria-label="Monday notes"></textarea>
+          </article>
+
+          <article class="day-card day-tuesday">
+            <div class="day-header">
+              <span>TUESDAY</span>
+              <input type="checkbox" aria-label="Tuesday done">
+            </div>
+            <textarea class="day-notes" aria-label="Tuesday notes"></textarea>
+          </article>
+
+          <article class="day-card day-wednesday">
+            <div class="day-header">
+              <span>WEDNESDAY</span>
+              <input type="checkbox" aria-label="Wednesday done">
+            </div>
+            <textarea class="day-notes" aria-label="Wednesday notes"></textarea>
+          </article>
+
+          <article class="day-card day-thursday">
+            <div class="day-header">
+              <span>THURSDAY</span>
+              <input type="checkbox" aria-label="Thursday done">
+            </div>
+            <textarea class="day-notes" aria-label="Thursday notes"></textarea>
+          </article>
+
+          <article class="day-card day-friday">
+            <div class="day-header">
+              <span>FRIDAY</span>
+              <input type="checkbox" aria-label="Friday done">
+            </div>
+            <textarea class="day-notes" aria-label="Friday notes"></textarea>
+          </article>
+
+          <div class="weekend-stack">
+            <article class="day-card day-saturday">
+              <div class="day-header">
+                <span>SATURDAY</span>
+                <input type="checkbox" aria-label="Saturday done">
+              </div>
+              <textarea class="day-notes" aria-label="Saturday notes"></textarea>
+            </article>
+
+            <article class="day-card day-sunday">
+              <div class="day-header">
+                <span>SUNDAY</span>
+                <input type="checkbox" aria-label="Sunday done">
+              </div>
+              <textarea class="day-notes" aria-label="Sunday notes"></textarea>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <div class="bottom-bar"></div>
+    </div>
+  </div>
+</body>
+</html>
