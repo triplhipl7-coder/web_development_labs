@@ -1,0 +1,261 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  background-color: #ececec;
+  color: #1f2328;
+  font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+  padding: 20px;
+}
+
+.planner-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.planner-sheet {
+  background-color: #ffffff;
+  border: 1px solid #b8bcc2;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+}
+
+/* Шапка */
+.planner-header {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: end;
+  gap: 20px;
+  padding: 16px 20px 12px;
+  border-bottom: 1.5px solid #9aa0a6;
+}
+
+.planner-title {
+  font-family: 'Oswald', sans-serif;
+  font-size: clamp(32px, 4.5vw, 52px);
+  font-weight: 700;
+  line-height: 0.95;
+  letter-spacing: 0.5px;
+  color: #4a4e54;
+}
+
+.meta-fields {
+  display: grid;
+  gap: 8px;
+}
+
+.meta-line {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: end;
+  gap: 8px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+}
+
+.line-input {
+  width: 100%;
+  min-width: 90px;
+  border: none;
+  border-bottom: 1px solid #9aa0a6;
+  background: transparent;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 12px;
+  color: #111827;
+  padding: 2px 4px;
+}
+
+.line-input:focus {
+  outline: none;
+  border-bottom-color: #111827;
+}
+
+.status-checks {
+  display: grid;
+  gap: 6px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+
+.check-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+/* Основна сітка: TO DO + Дні тижня */
+.planner-grid {
+  display: grid;
+  grid-template-columns: minmax(220px, 1fr) minmax(320px, 3fr);
+}
+
+.todo-column {
+  padding: 10px 14px 16px;
+  border-right: 1.5px solid #9aa0a6;
+  display: grid;
+  grid-template-rows: auto auto 1fr auto;
+  gap: 14px;
+}
+
+.todo-heading {
+  text-align: right;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  margin-bottom: -6px;
+}
+
+.section-label {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  margin-bottom: 6px;
+}
+
+.task-list {
+  list-style: none;
+  display: grid;
+  gap: 5px;
+}
+
+.task-item {
+  display: grid;
+  grid-template-columns: 14px 1fr;
+  align-items: end;
+  gap: 7px;
+}
+
+.task-line {
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid #b5bac0;
+  background: transparent;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 12px;
+  color: #111827;
+  padding: 1px 2px;
+}
+
+.task-line:focus {
+  outline: none;
+  border-bottom-color: #111827;
+}
+
+input[type="checkbox"] {
+  width: 13px;
+  height: 13px;
+  accent-color: #374151;
+  cursor: pointer;
+}
+
+/* Дні тижня */
+.days-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(120px, 1fr));
+  grid-template-rows: repeat(2, minmax(220px, 1fr));
+}
+
+.day-card {
+  border-right: 1px solid #9aa0a6;
+  border-bottom: 1px solid #9aa0a6;
+  padding: 8px 10px;
+  display: grid;
+  grid-template-rows: auto 1fr;
+  gap: 6px;
+}
+
+.day-wednesday,
+.weekend-stack {
+  border-right: none;
+}
+
+.day-header {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: #374151;
+}
+
+.day-notes {
+  width: 100%;
+  height: 100%;
+  min-height: 85px;
+  resize: none;
+  border: none;
+  background: transparent;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 12px;
+  line-height: 1.45;
+  color: #111827;
+}
+
+.day-notes:focus {
+  outline: none;
+  background-color: #fafafa;
+}
+
+.weekend-stack {
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+}
+
+.weekend-stack .day-card {
+  border-right: none;
+}
+
+.weekend-stack .day-card:last-child {
+  border-bottom: 1px solid #9aa0a6;
+}
+
+.bottom-bar {
+  height: 14px;
+  background-color: #b5b9be;
+}
+
+/* Реакція на зміну розміру екрану */
+@media (max-width: 900px) {
+  .planner-header {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .planner-title {
+    grid-column: 1 / -1;
+  }
+
+  .planner-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .todo-column {
+    border-right: none;
+    border-bottom: 1.5px solid #9aa0a6;
+  }
+
+  .days-grid {
+    grid-template-columns: repeat(2, minmax(140px, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  body {
+    padding: 8px;
+  }
+
+  .planner-header,
+  .days-grid {
+    grid-template-columns: 1fr;
+  }
+}
