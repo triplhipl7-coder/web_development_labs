@@ -1,0 +1,151 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+}
+
+/* Анімований фон сцени (зміна градієнту неба + рух хмар) */
+.scene {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  animation: skyCycle 12s ease-in-out infinite alternate;
+}
+
+.sky-layer {
+  position: inset 0;
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 75% 20%, rgba(255, 255, 255, 0.45), transparent 45%);
+  pointer-events: none;
+}
+
+.cloud {
+  position: absolute;
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 999px;
+  filter: blur(1px);
+}
+
+.cloud-1 {
+  width: 150px;
+  height: 46px;
+  top: 14%;
+  left: -180px;
+  animation: moveCloud 18s linear infinite;
+}
+
+.cloud-2 {
+  width: 110px;
+  height: 34px;
+  top: 26%;
+  left: -140px;
+  opacity: 0.7;
+  animation: moveCloud 26s linear infinite reverse;
+}
+
+.hills {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 34vh;
+  background:
+    radial-gradient(circle at 20% 25%, #4ade80 0%, #22c55e 55%, #15803d 100%);
+  border-top: 4px solid #16a34a;
+}
+
+/* Сцена з персонажем */
+.stage {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  padding-bottom: 18vh;
+}
+
+/* Спрайт персонажа (підставте свій sprite sheet з pokemondb.net/sprites) */
+.pokemon-sprite {
+  width: 96px;
+  height: 96px;
+  background-image: url("sprite.png");
+  background-repeat: no-repeat;
+  background-position: 0 0;
+  background-size: auto 96px;
+  image-rendering: pixelated;
+  animation:
+    spriteFrames 0.8s steps(4) infinite,
+    pokemonHop 1.6s ease-in-out infinite;
+}
+
+.ground-shadow {
+  width: 72px;
+  height: 16px;
+  margin-top: 6px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.28);
+  animation: shadowScale 1.6s ease-in-out infinite;
+}
+
+@keyframes skyCycle {
+  0% {
+    background: linear-gradient(180deg, #38bdf8 0%, #bae6fd 68%, #86efac 68%, #22c55e 100%);
+  }
+  50% {
+    background: linear-gradient(180deg, #818cf8 0%, #fbcfe8 68%, #86efac 68%, #22c55e 100%);
+  }
+  100% {
+    background: linear-gradient(180deg, #1e293b 0%, #475569 68%, #4ade80 68%, #15803d 100%);
+  }
+}
+
+@keyframes moveCloud {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(125vw);
+  }
+}
+
+/* Покадрова зміна позиції фону спрайт-аркуша */
+@keyframes spriteFrames {
+  0% {
+    background-position: 0 0;
+  }
+  100% {
+    background-position: -384px 0;
+  }
+}
+
+/* Динаміка руху/стрибка персонажа */
+@keyframes pokemonHop {
+  0%, 100% {
+    transform: translateY(0) scaleX(1.04) scaleY(0.95);
+  }
+  45% {
+    transform: translateY(-38px) scaleX(0.96) scaleY(1.04);
+  }
+}
+
+@keyframes shadowScale {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.32;
+  }
+  45% {
+    transform: scale(0.65);
+    opacity: 0.16;
+  }
+}
