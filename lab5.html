@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лабораторна робота №5 — Portfolio</title>
+  <link rel="stylesheet" href="lab5.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#" class="brand">Portfolio.</a>
+      <nav class="nav">
+        <a href="#about">Про мене</a>
+        <a href="#projects">Проєкти</a>
+        <a href="#contacts">Контакти</a>
+      </nav>
+      <a href="#contacts" class="btn-primary">Зв'язатися</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="about">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="badge">Web &amp; UI/UX</span>
+          <h1>Привіт, я розробник веб-інтерфейсів і додатків</h1>
+          <p>Створюю акуратні, адаптивні та зрозумілі веб-сторінки з фокусом на структуру, типографіку і зручність користувача.</p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn-primary">Переглянути роботи</a>
+            <a href="#contacts" class="btn-secondary">Деталі</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="avatar-box">UI / WEB</div>
+          <div class="hero-stats">
+            <div>
+              <strong>5+</strong>
+              <span>Навчальних і реальних проєктів</span>
+            </div>
+            <div>
+              <strong>HTML / CSS</strong>
+              <span>Flexbox, Grid, адаптивність</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects" id="projects">
+      <div class="container">
+        <h2>Вибрані проєкти</h2>
+        <div class="projects-grid">
+          <article class="project-card">
+            <h3>YouTube Flexbox Layout</h3>
+            <p>Макет головної сторінки відеоплатформи з навігацією, тегами та картками контенту.</p>
+          </article>
+          <article class="project-card">
+            <h3>Fullsize Keyboard Grid</h3>
+            <p>Повнорозмірна клавіатура на CSS Grid із тінями та станами клавіш.</p>
+          </article>
+          <article class="project-card">
+            <h3>Portfolio Landing Page</h3>
+            <p>Головна сторінка портфоліо, підготовлена до подальшого розширення та мобільної версії.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contacts">
+    <div class="container footer-inner">
+      <p>© 2026 Portfolio. Усі права захищено.</p>
+      <a href="mailto:example@email.com">example@email.com</a>
+    </div>
+  </footer>
+
+  <!-- Фіксоване посилання на Figma-темплейт через position: fixed -->
+  <a
+    href="https://www.figma.com/community"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="figma-fixed-link"
+  >
+    Figma Template ↗
+  </a>
+</body>
+</html>
