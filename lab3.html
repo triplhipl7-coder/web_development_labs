@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YouTube Flexbox Layout</title>
+  <link rel="stylesheet" href="lab3.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="logo">YouTube</div>
+    <div class="search-box">
+      <input type="text" placeholder="Пошук">
+      <button type="button">Пошук</button>
+    </div>
+    <div class="user-actions">Увійти</div>
+  </header>
+
+  <div class="page-body">
+    <aside class="sidebar">
+      <nav class="nav-group">
+        <a href="#" class="active">Головна</a>
+        <a href="#">YouTube Shorts</a>
+        <a href="#">Підписки</a>
+        <a href="#">YouTube Music</a>
+      </nav>
+      <hr>
+      <nav class="nav-group">
+        <div class="nav-title">Ви &gt;</div>
+        <a href="#">Ваш канал</a>
+        <a href="#">Історія</a>
+        <a href="#">Ваші відео</a>
+        <a href="#">Переглянути пізніше</a>
+        <a href="#">Завантаження</a>
+      </nav>
+      <hr>
+      <nav class="nav-group">
+        <div class="nav-title">Підписки</div>
+        <a href="#">Канал 1</a>
+        <a href="#">Канал 2</a>
+        <a href="#">Канал 3</a>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <div class="chips-bar">
+        <span class="chip active">Усі</span>
+        <span class="chip">Ігри</span>
+        <span class="chip">Музика</span>
+        <span class="chip">Пряма трансляція</span>
+        <span class="chip">Новини</span>
+        <span class="chip">Дизайн</span>
+        <span class="chip">Програмування</span>
+      </div>
+
+      <section class="videos-grid">
+        <article class="video-card">
+          <div class="thumb"></div>
+          <div class="video-meta">
+            <div class="avatar"></div>
+            <div class="video-text">
+              <h3>Назва відео 1</h3>
+              <p>Автор каналу</p>
+              <span>120 тис. переглядів · 2 дні тому</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <div class="thumb"></div>
+          <div class="video-meta">
+            <div class="avatar"></div>
+            <div class="video-text">
+              <h3>Назва відео 2</h3>
+              <p>Автор каналу</p>
+              <span>45 тис. переглядів · 5 днів тому</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <div class="thumb"></div>
+          <div class="video-meta">
+            <div class="avatar"></div>
+            <div class="video-text">
+              <h3>Назва відео 3</h3>
+              <p>Автор каналу</p>
+              <span>890 тис. переглядів · 1 тиждень тому</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <div class="thumb"></div>
+          <div class="video-meta">
+            <div class="avatar"></div>
+            <div class="video-text">
+              <h3>Назва відео 4</h3>
+              <p>Автор каналу</p>
+              <span>15 тис. переглядів · 3 тижні тому</span>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section class="shorts-section">
+        <h2>YouTube Shorts</h2>
+        <div class="shorts-row">
+          <div class="short-card">Short 1</div>
+          <div class="short-card">Short 2</div>
+          <div class="short-card">Short 3</div>
+          <div class="short-card">Short 4</div>
+          <div class="short-card">Short 5</div>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
