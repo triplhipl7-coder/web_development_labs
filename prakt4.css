@@ -1,0 +1,186 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: #d8dce2;
+  font-family: 'JetBrains Mono', 'Space Grotesk', sans-serif;
+  padding: 20px;
+}
+
+.keyboard-frame {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  gap: 14px;
+  padding: 20px;
+  border-radius: 18px;
+  background: #c7ccd3;
+  border: 2px solid #9ea6b2;
+  box-shadow:
+    0 18px 35px rgba(20, 25, 35, 0.22),
+    inset 0 2px 2px rgba(255, 255, 255, 0.7),
+    inset 0 -3px 5px rgba(0, 0, 0, 0.15);
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.top-bar {
+  display: grid;
+  grid-template-columns: auto repeat(4, auto) 1fr;
+  align-items: center;
+  gap: 14px;
+}
+
+.fn-group {
+  display: grid;
+  grid-auto-flow: column;
+  gap: 6px;
+}
+
+.leds {
+  display: grid;
+  grid-auto-flow: column;
+  justify-content: end;
+  gap: 10px;
+  padding-right: 6px;
+}
+
+.led {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #8c939e;
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.4);
+}
+
+.led.active {
+  background: #22c55e;
+  box-shadow: 0 0 8px rgba(34, 197, 94, 0.8);
+}
+
+.main-grid {
+  display: grid;
+  grid-template-columns: 15fr 3fr 4fr;
+  gap: 14px;
+  align-items: stretch;
+}
+
+.alpha-grid {
+  display: grid;
+  grid-template-columns: repeat(15, minmax(42px, 1fr));
+  grid-auto-rows: 46px;
+  gap: 6px;
+}
+
+.nav-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(42px, 1fr));
+  grid-template-rows: repeat(2, 46px) 1fr;
+  gap: 6px;
+}
+
+.arrows-grid {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(42px, 1fr));
+  grid-template-rows: repeat(2, 46px);
+  gap: 6px;
+  align-content: end;
+}
+
+.numpad-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(42px, 1fr));
+  grid-template-rows: repeat(5, 46px);
+  gap: 6px;
+}
+
+/* Базовий стиль клавіші + тіні */
+.key {
+  font-family: 'Space Grotesk', 'JetBrains Mono', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  color: #1e242b;
+  background: linear-gradient(180deg, #f8f9fb 0%, #e4e7ec 100%);
+  border: 1px solid #aeb5c0;
+  border-radius: 7px;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: 4px;
+  box-shadow:
+    0 4px 0 #9aa2ae,
+    0 6px 10px rgba(0, 0, 0, 0.18),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  transition: transform 0.08s ease, box-shadow 0.08s ease, background 0.15s ease;
+}
+
+/* Стани клавіш */
+.key:hover {
+  background: linear-gradient(180deg, #ffffff 0%, #eef1f5 100%);
+  border-color: #64748b;
+  box-shadow:
+    0 5px 0 #8b94a2,
+    0 8px 14px rgba(15, 23, 42, 0.22),
+    inset 0 1px 0 #ffffff;
+}
+
+.key:active,
+.key:focus-visible {
+  transform: translateY(3px);
+  background: linear-gradient(180deg, #dce2ea 0%, #cfd6e0 100%);
+  box-shadow:
+    0 1px 0 #8b94a2,
+    0 2px 4px rgba(0, 0, 0, 0.2),
+    inset 0 2px 4px rgba(0, 0, 0, 0.15);
+  outline: none;
+}
+
+.mod-key {
+  background: linear-gradient(180deg, #e5e9ef 0%, #cfd5de 100%);
+  color: #27303f;
+}
+
+/* Розміри широких і високих клавіш у Grid */
+.wide-15 {
+  grid-column: span 2;
+}
+
+.wide-175 {
+  grid-column: span 2;
+}
+
+.wide-2 {
+  grid-column: span 2;
+}
+
+.wide-225 {
+  grid-column: span 2;
+}
+
+.wide-275 {
+  grid-column: span 3;
+}
+
+.enter-key {
+  grid-column: span 2;
+  background: linear-gradient(180deg, #eef2f7 0%, #d7dde6 100%);
+}
+
+.spacebar {
+  grid-column: span 4;
+}
+
+.num-tall {
+  grid-row: span 2;
+}
+
+.num-wide {
+  grid-column: span 2;
+}
